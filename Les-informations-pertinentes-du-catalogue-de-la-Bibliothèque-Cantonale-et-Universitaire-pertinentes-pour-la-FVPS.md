@@ -9,6 +9,6 @@ Merci de renseigner sur les aspects suivants :
 * quelle information existe pour chaque object (livre etc.)?
 
 **Export**
-Comment exploiter ces données (API ?)?
+* Comment exploiter ces données (API ?)?
 
 
