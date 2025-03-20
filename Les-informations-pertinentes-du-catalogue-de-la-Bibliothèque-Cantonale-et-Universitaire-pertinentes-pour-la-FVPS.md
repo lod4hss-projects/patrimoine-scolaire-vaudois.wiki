@@ -1,4 +1,13 @@
-Merci de renseigner sur les aspects suivants :
+# Documentation envoyé par Noémie Payot - BCU Lausanne
+
+
+[Documentation catalogue BCU.docx](https://github.com/user-attachments/files/19376208/Documentation.catalogue.BCU.docx)
+
+
+
+voir les éléments clés aussi en bas.
+***
+
 
 
 
@@ -824,3 +833,6 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 
 # **Export**
 * Comment exploiter ces données (API ?)?
+***
+
+***
