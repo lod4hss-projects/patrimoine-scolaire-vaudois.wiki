@@ -830,9 +830,4 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 
 
 	 	 
-
-# **Export**
-* Comment exploiter ces données (API ?)?
-***
-
 ***
